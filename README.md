@@ -202,3 +202,5 @@ Other domains (app, bridge-ai-os.tech) as needed:
 | Business UI | `https://business.supaco.ai/` | Dashboard (same as Pages app) |
 | Treasury | `https://treasury.supaco.ai/` | Redirect to `business.supaco.ai/#treasury` or same app |
 | Pages alias | `https://master.bridge-dashboard-9p1.pages.dev/` | Dashboard; uses `config.json` → api.supaco.ai |
+#   m a s t e r . b r i d g e  
+ 
